@@ -10,10 +10,11 @@
   display: flex;
   justify-content: center;
 }
+display;block;
 
 
 #box-1{
-    background-color: blue;
+    background-color: rgb(55, 137, 161);
      width: 20%;
     height: 400px;
 }
@@ -26,4 +27,4 @@
   background-color: (hover)rgb(151, 134, 38);
    width: 20%;
     height: 400px;
-}
+}background-coler
